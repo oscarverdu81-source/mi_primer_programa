@@ -1,0 +1,11 @@
+# Prueba de creacion de variales con if, for , 2nombre , mi-nombre
+if = 08 
+#al intentar crear esta variale me da error de sintaxis, ya que if es una palabra reservada en python
+for = 08
+#al intentar crear esta variale me da error de sintaxis, ya que for es una palabra reservada en python
+2nombre = "Oscar Verdu" 
+#al intentar crear esta variale me da error de sintaxis, ya que 2nombre no es un nombre válido para una variable en python
+# arroja error de sintaxis, ya que el nombre de la variable no puede comenzar con un número
+mi_nombre = "Oscar Verdu"
+#esta variable es válida, ya que sigue la convención snake_case para nombrar variables en python
+
